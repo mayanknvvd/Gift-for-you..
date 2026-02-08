@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Gift For You!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <a href="gift.html" class="gift-box">🎁</a>
+        <p class="instruction">Tap on the gift box to open your surprise!</p>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="flashy-text">tujhe Kisi Ne gift to nahin diya Riya play meri taraf se Baba Ji ka thullu</h1>
+        <div class="emoji-flash">🤏😂</div>
+    </div>
+</body>
+</html>
+body {
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
+    text-align: center;
+}
+
+.container { padding: 20px; }
+
+/* The Gift Box Wiggle */
+.gift-box {
+    font-size: 100px;
+    text-decoration: none;
+    display: inline-block;
+    animation: wiggle 1s infinite;
+    cursor: pointer;
+}
+
+@keyframes wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-10deg); }
+    75% { transform: rotate(10deg); }
+}
+
+.instruction {
+    color: white;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+/* Flashy Prank Text */
+.flashy-text {
+    font-size: 40px;
+    font-weight: bold;
+    animation: flash 0.2s infinite;
+}
+
+@keyframes flash {
+    0% { color: #ff0000; text-shadow: 0 0 10px #ff0000; }
+    25% { color: #00ff00; text-shadow: 0 0 10px #00ff00; }
+    50% { color: #ffff00; text-shadow: 0 0 10px #ffff00; }
+    75% { color: #ff00ff; text-shadow: 0 0 10px #ff00ff; }
+    100% { color: #00ffff; text-shadow: 0 0 10px #00ffff; }
+}
+
+.emoji-flash { font-size: 60px; margin-top: 20px; }
